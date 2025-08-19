@@ -1,0 +1,20 @@
+#BlueJ class context
+comment0.params=id\ amt\ ssn
+comment0.target=Account(int,\ double,\ java.lang.String)
+comment0.text=\n\ Creates\ new\ Account.\n\ @param\ id\t\ Account\ number\ being\ created.\n\ @param\ amt\tAmount\ of\ initial\ deposit.\n\ @param\ ssn\t\ Social\ security\ number\ of\ owner.\n
+comment1.params=amt
+comment1.target=void\ deposit(double)
+comment1.text=Deposit\ amt\ into\ account\ (if\ amt\ is\ positive).
+comment2.params=amt
+comment2.target=boolean\ withdraw(double)
+comment2.text=Withdraw\ amt\ from\ account\ and\ return\ true\ if\ successful.
+comment3.params=dest\ amt
+comment3.target=boolean\ transferTo(Account,\ double)
+comment3.text=\n\ Transfer\ amt\ from\ current\ account\ to\ "dest".\n\ @param\ dest\ Account\ to\ which\ money\ should\ be\ moved.\n\ @param\ amt\tAmount\ to\ be\ transfered.\n\ @return\ true\ if\ transaction\ succeeds;\ false\ otherwise.\n
+comment4.params=
+comment4.target=void\ display()
+comment4.text=Display\ account\ information\ real\ pretty-like.
+comment5.params=
+comment5.target=java.lang.String\ toString()
+comment5.text=@return\ account\ number
+numComments=6

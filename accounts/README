@@ -1,0 +1,6 @@
+This set of examples introduces inheritance:
+
+Account -> JointAccount -> JointSavingsAccount
+
+See DemoAll.java for demonstration of polymorphism in action.
+

@@ -1,0 +1,8 @@
+#BlueJ class context
+comment0.params=id\ amt\ ssn\ jssn
+comment0.target=JointAccount(int,\ double,\ java.lang.String,\ java.lang.String)
+comment0.text=\n\ Creates\ new\ JointAccount.\n\n\ @param\ id\t\tAccount\ number\ being\ created.\n\ @param\ amt\t\ Amount\ of\ initial\ deposit.\n\ @param\ ssn\t\ Social\ security\ number\ of\ owner.\n\ @param\ jssn\tSocial\ security\ number\ of\ joint\ owner.\n
+comment1.params=
+comment1.target=void\ display()
+comment1.text=\n\ Display\ account\ information\ real\ pretty-like.\n
+numComments=2

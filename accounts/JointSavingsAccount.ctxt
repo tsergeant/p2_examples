@@ -1,0 +1,11 @@
+#BlueJ class context
+comment0.params=id\ amt\ ssn\ jssn\ apr
+comment0.target=JointSavingsAccount(int,\ double,\ java.lang.String,\ java.lang.String,\ double)
+comment0.text=\n\ Creates\ new\ JointAccount.\n\n\ @param\ id\t\tAccount\ number\ being\ created.\n\ @param\ amt\t\ Amount\ of\ initial\ deposit.\n\ @param\ ssn\t\ Social\ security\ number\ of\ owner.\n\ @param\ jssn\tSocial\ security\ number\ of\ joint\ owner.\n\ @param\ rate\tAnnual\ percentage\ rate\ earned\ on\ balance.\n
+comment1.params=
+comment1.target=void\ display()
+comment1.text=\n\ Display\ account\ information\ real\ pretty-like.\n
+comment2.params=
+comment2.target=double\ addInterest()
+comment2.text=\n\ Apply\ interest\ earnings.\n\ @return\ The\ amount\ of\ interest\ earned\ this\ period.\n
+numComments=3
